@@ -1372,6 +1372,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Mini Xmax Tree 2: \n    I_{LED} = 20mA\n	V_{f} = 2.7V"
+		(exclude_from_sim no)
+		(at 173.99 82.804 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "230fe4a6-ccd9-42c7-b9f5-4f857ac842f6")
+	)
 	(junction
 		(at 168.91 73.66)
 		(diameter 0)
