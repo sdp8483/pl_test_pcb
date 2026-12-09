@@ -1,4 +1,4 @@
-( pcb2gcode 2.5.0 )
+( pcb2gcode 3.3.0 )
 ( Software-independent Gcode )
 
 ( This file uses 2 drill bit sizes. )
@@ -83,10 +83,10 @@ G0 Z2.00000
 G04 P1.00000
 
 G1 F120.00000
-G0 X-18.00000 Y-27.13500
+G0 X-16.72500 Y-29.50000
 G1 Z-2.50000
 G1 Z2.00000
-G0 X-18.00000 Y-29.67500
+G0 X-19.26500 Y-29.50000
 G1 Z-2.50000
 G1 Z2.00000
 
