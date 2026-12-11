@@ -96,7 +96,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(aux_axis_origin 122 67)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_57555554)
@@ -1141,6 +1140,17 @@
 			(uuid "7cdcabf1-6587-46fb-a2d5-f73a059708cc")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3d_models/pl_esp32.3dshapes/esp32-c3-supermini.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "B.Cu")
@@ -2384,6 +2394,22 @@
 		(uuid "f6f99eb8-46a4-49e4-954f-d9299b2a809f")
 	)
 	(segment
+		(start 147.62 80.31)
+		(end 142.339737 80.31)
+		(width 1.2)
+		(layer "B.Cu")
+		(net "/LED_STRING_CTRL")
+		(uuid "b4e5c6bc-5cd1-454b-83c8-4b4dd4a16a81")
+	)
+	(segment
+		(start 142.339737 80.31)
+		(end 142.339591 80.309854)
+		(width 1.2)
+		(layer "B.Cu")
+		(net "/LED_STRING_CTRL")
+		(uuid "c73f94f3-b49e-4882-8799-ecf04cd04007")
+	)
+	(segment
 		(start 140.339591 80.309854)
 		(end 140.339591 83.262354)
 		(width 1.2)
@@ -2406,22 +2432,6 @@
 		(layer "B.Cu")
 		(net "Net-(Q1-C)")
 		(uuid "353f390c-2378-4b5c-a5ff-3d153bef8a96")
-	)
-	(segment
-		(start 147.62 80.31)
-		(end 142.339737 80.31)
-		(width 1.2)
-		(layer "B.Cu")
-		(net "/LED_STRING_CTRL")
-		(uuid "b4e5c6bc-5cd1-454b-83c8-4b4dd4a16a81")
-	)
-	(segment
-		(start 142.339737 80.31)
-		(end 142.339591 80.309854)
-		(width 1.2)
-		(layer "B.Cu")
-		(net "/LED_STRING_CTRL")
-		(uuid "c73f94f3-b49e-4882-8799-ecf04cd04007")
 	)
 	(zone
 		(layer "B.Cu")
